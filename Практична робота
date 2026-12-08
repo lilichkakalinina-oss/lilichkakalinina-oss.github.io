@@ -1,0 +1,57 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Портфоліо</title>
+</head>
+<body bgcolor="LightPink" text="White" style="font-family: Arial, sans-serif;">
+
+    <table width="800" border="1" bordercolor="Silver" cellspacing="15" cellpadding="15" align="center" bgcolor="White">
+        
+       
+        <tr>
+            <td colspan="2" align="center" bgcolor="AliceBlue">
+                <h2>ПОРТФОЛІО</h2>
+            </td>
+        </tr>
+
+     
+        <tr valign="top">
+            <td width="30%">
+                <table width="100%" border="1" bordercolor="Silver" cellspacing="0" cellpadding="10" bgcolor="WhiteSmoke">
+                    <tr><td align="center"><a href="#1">Пункт 1</a></td></tr>
+                </table>
+                <br>
+                <table width="100%" border="1" bordercolor="Silver" cellspacing="0" cellpadding="10" bgcolor="WhiteSmoke">
+                    <tr><td align="center"><a href="#2">Пункт 2</a></td></tr>
+                </table>
+                <br>
+                <table width="100%" border="1" bordercolor="Silver" cellspacing="0" cellpadding="10" bgcolor="WhiteSmoke">
+                    <tr><td align="center"><a href="#3">Пункт 3</a></td></tr>
+                </table>
+                <br>
+                <table width="100%" border="1" bordercolor="Silver" cellspacing="0" cellpadding="10" bgcolor="WhiteSmoke">
+                    <tr><td align="center"><a href="#4">Пункт 4</a></td></tr>
+                </table>
+            </td>
+
+            <td width="70%" height="260" bgcolor="WhiteSmoke">
+                <td width="70%" height="260" bgcolor="WhiteSmoke" align="center">
+    <img src="IMG_0837.HEIF" width="100">
+    <p>Основний блок</p>
+</td>
+            
+                <p>Основний блок</p>
+            </td>
+        </tr>
+
+        
+        <tr>
+            <td colspan="2" align="center" bgcolor="AliceBlue">
+                <i>Цитата</i>
+            </td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
